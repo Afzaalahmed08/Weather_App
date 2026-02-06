@@ -46,3 +46,19 @@ app.*.map.json
 
 # .gitignore 
 lib/secret.dart
+
+# Flutter/Dart build files
+/build/
+/.android/
+/ios/Flutter/.last_build_id
+.dart_tool/
+/.flutter-plugins-dependencies
+.pub-cache/
+/pub/
+/coverage/
+
+# Platform runner folders
+/linux/runner/
+/windows/runner/
+/macos/Runner/
+
